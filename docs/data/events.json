@@ -1,23 +1,6 @@
 {
- "updated": "2026-12-01 17:43",
+ "updated": "2026-12-03 00:34",
  "events": [
-  {
-   "id": "songshan-b2735b74-e7db-41e2-911b-004e857f8d29",
-   "title": "融 · 全球 | 2026 年 iF 設計獎獲獎作品展（VI）",
-   "start": "2026-11-06",
-   "end": "2026-12-02",
-   "place": "松山文創園區",
-   "address": "臺北市信義區光復南路133號",
-   "lat": 25.044,
-   "lng": 121.5606,
-   "km": 14.9,
-   "min": 29,
-   "price": "",
-   "url": "https://www.songshanculturalpark.org/exhibition/activity/b2735b74-e7db-41e2-911b-004e857f8d29",
-   "unit": "松山文創園區",
-   "desc": "11 月 6 日開展的「融 · 全球｜2026 年 iF 設計獎獲獎作品展（VI）」，集結 50 件來自全球的 iF 設計獎獲獎作品，從智慧科技、行動辦公與數位工具，到家具、照明、包裝設計、品牌溝通與傳統工藝，透過不同文化背景與設計觀點，呈現當代設計回應生活需求的多元面貌。",
-   "permanent": false
-  },
   {
    "id": "6ae8c3fa26b3245efc753778",
    "title": "【2026駐館藝術家開放工作室】「PRE-Remains」展覽導覽",
@@ -312,6 +295,23 @@
    "permanent": false
   },
   {
+   "id": "6b09562026b3245efc7538b4",
+   "title": "人間有味是清歡",
+   "start": "2026-12-16",
+   "end": "2026-12-27",
+   "place": "國立臺灣藝術教育館 第3展覽廳",
+   "address": "臺北市南海路四十七號",
+   "lat": 25.032319,
+   "lng": 121.51206,
+   "km": 10.0,
+   "min": 21,
+   "price": "",
+   "url": "https://www.arte.gov.tw/pro1_exh_now.asp?KeyID=4613",
+   "unit": "",
+   "desc": "人間有味是清歡。是創作者累積30多年畫筆生涯，堅持利用工作餘暇寄情藝術，展出有台灣鄉土溫情的兒童插畫、畫室裡的靜物寫生、旅途中的色彩光影，期望透過作品，邀您在繁華步調中放慢腳步，尋回生命最純粹的日常美好滋味。 “Finding Joy in Life’s Simple Pleasures” reflects the a",
+   "permanent": false
+  },
+  {
    "id": "6a3ed9eb26b3247a14361dd4",
    "title": "「後慈湖・蔣生活」常設展",
    "start": "2026-04-22",
@@ -470,6 +470,24 @@
    "permanent": false
   },
   {
+   "id": "6afe607aeb43b0845c061f79",
+   "title": "早午餐兄弟BRUNCH CAFÉ 放空所",
+   "start": "2026-12-17",
+   "end": "2027-01-31",
+   "place": "華山文創園區中7A館 維修工場",
+   "address": "臺北市中正區八德路一段一號",
+   "lat": 25.0441,
+   "lng": 121.5293,
+   "km": 12.1,
+   "min": 24,
+   "price": "",
+   "url": "",
+   "unit": "",
+   "desc": "",
+   "permanent": false,
+   "close": "19:00"
+  },
+  {
    "id": "tfam-818",
    "title": "2026臺北美術獎",
    "start": "2026-10-24",
@@ -535,6 +553,23 @@
    "url": "https://www.tfam.museum/Exhibition/Exhibition_page.aspx?id=816&ddlLang=zh-tw",
    "unit": "臺北市立美術館",
    "desc": "愛，看不見、摸不到，卻一直存在我們的生活裡。《I Spy Love，發現愛》從心跳、引力、記憶、距離、身體與時間出發，透過四位藝術家的創作，邀請觀眾重新觀看關係如何形成、延續與被感知。 展覽結合聲音、攝影、雕塑、錄像與互動體驗，孩子與大人將一起傾聽心跳、觀察彼此、分享記憶、交換角色，並透過小書、觀展任務與創作體驗，把生",
+   "permanent": false
+  },
+  {
+   "id": "cksmh-61193",
+   "title": "TOMICA & PLARAIL交通慶典 in TAIPEI",
+   "start": "2026-12-17",
+   "end": "2027-03-01",
+   "place": "中正紀念堂 1展廳",
+   "address": "臺北市中正區中山南路21號",
+   "lat": 25.0347,
+   "lng": 121.5218,
+   "km": 11.0,
+   "min": 23,
+   "price": "",
+   "url": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61193",
+   "unit": "中正紀念堂",
+   "desc": "日本超人氣大型交通世界登台！結合動態鐵道造景、經典小汽車與互動闖關的親子交通慶典！結合日本TAKARATOMY旗下兩大代表性玩具品牌——「TOMICA多美小汽車」與「PLARAIL多美火車」，本展首度將日本大型交通世界巡迴展移師台灣舉辦！打破傳統靜態陳列模式，融合大規模動態鐵道造景、歷年經典小汽車展...",
    "permanent": false
   },
   {
