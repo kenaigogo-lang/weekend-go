@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-04 04:51",
+ "updated": "2026-12-04 18:30",
  "events": [
+  {
+   "id": "6ae8c3fa26b3245efc753778",
+   "title": "【2026駐館藝術家開放工作室】「PRE-Remains」展覽導覽",
+   "start": "2026-12-05",
+   "end": "2026-12-06",
+   "place": "國家音樂廳排練室一",
+   "address": "臺北市中正區中山南路21-1號",
+   "lat": 25.0367564,
+   "lng": 121.519047,
+   "km": 10.8,
+   "min": 22,
+   "price": "",
+   "url": "https://www.opentix.life/program/2112454717336662016",
+   "unit": "",
+   "desc": "",
+   "permanent": false,
+   "close": "16:00"
+  },
   {
    "id": "6ae19da726b3245efc753731",
    "title": "115年度高級中等學校「飛越海洋、創藝臺灣」海洋美學夏令營作品巡迴展",
@@ -624,6 +642,24 @@
    "permanent": false
   },
   {
+   "id": "6ad7a1c526b3245efc7536cd",
+   "title": "現代藝術百年：莫內到馬諦斯-托雷多美術館珍藏展II",
+   "start": "2026-12-12",
+   "end": "2027-04-13",
+   "place": "富邦美術館1樓",
+   "address": "臺北市信義區松高路79號",
+   "lat": 25.03938,
+   "lng": 121.5712054,
+   "km": 15.7,
+   "min": 30,
+   "price": "",
+   "url": "https://www.opentix.life/program/2107772014162726913",
+   "unit": "",
+   "desc": "",
+   "permanent": false,
+   "close": "18:00"
+  },
+  {
    "id": "songshan-ef7b55b4-2233-4615-91d4-52b85290628a",
    "title": "2026 金點設計展",
    "start": "2026-11-17",
@@ -1139,6 +1175,24 @@
    "unit": "中正紀念堂",
    "desc": "展覽內容介紹，請點選以下連結https://www.cksmh.gov.tw/cp.aspx?n=10317",
    "permanent": true
+  },
+  {
+   "id": "6955575326b32416dc3491e4",
+   "title": "2026【唱 我們的歌 流行音樂故事展】",
+   "start": "2026-01-01",
+   "end": "2030-12-31",
+   "place": "臺北流行音樂中心文化館",
+   "address": "臺北市南港區忠孝東路七段99號",
+   "lat": 25.0512648183006,
+   "lng": 121.597644125407,
+   "km": 18.7,
+   "min": 35,
+   "price": "",
+   "url": "https://www.opentix.life/program/1997861121855938561",
+   "unit": "文化部",
+   "desc": "",
+   "permanent": true,
+   "close": "17:00"
   }
  ]
 }
