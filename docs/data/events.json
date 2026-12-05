@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 18:30",
+ "updated": "2026-12-05 10:45",
  "events": [
   {
    "id": "6ae8c3fa26b3245efc753778",
@@ -276,6 +276,23 @@
    "url": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61191",
    "unit": "中正紀念堂",
    "desc": "「MAKAPAH」源自阿美族語「美、漂亮、令人讚嘆」，原民會自2013年開辦MAKAPAH美術獎，以攝影、繪畫及兒童創作記錄原住民族文化與生命故事。 「第11屆MAKAPAH美術...",
+   "permanent": false
+  },
+  {
+   "id": "cksmh-61194",
+   "title": "洄瀾情深 蔡美慧畫藝暨陶瓷展(免費參觀)",
+   "start": "2026-12-19",
+   "end": "2026-12-27",
+   "place": "中正紀念堂 4展廳",
+   "address": "臺北市中正區中山南路21號",
+   "lat": 25.0347,
+   "lng": 121.5218,
+   "km": 11.0,
+   "min": 23,
+   "price": "免費",
+   "url": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61194",
+   "unit": "中正紀念堂",
+   "desc": "藝術家蔡美慧曾旅居海內外，師事多位書畫名家，熟練花鳥、山水與人物技法，本次個展回望藝術創作歷程，把對家人、土地與生命的深厚情感化為筆墨與釉彩。展出作品涵蓋水墨、陶瓷及溼壁畫、洋彩瓷等媒材，題材橫跨人物、山水、花卉及蟲...",
    "permanent": false
   },
   {
