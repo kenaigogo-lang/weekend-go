@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 18:52",
+ "updated": "2026-12-13 16:59",
  "events": [
   {
    "id": "huashan-6b05696efd5bae136c39e7de",
@@ -275,6 +275,57 @@
    "url": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61191",
    "unit": "中正紀念堂",
    "desc": "「MAKAPAH」源自阿美族語「美、漂亮、令人讚嘆」，原民會自2013年開辦MAKAPAH美術獎，以攝影、繪畫及兒童創作記錄原住民族文化與生命故事。 「第11屆MAKAPAH美術...",
+   "permanent": false
+  },
+  {
+   "id": "6ae19da726b3245efc753732",
+   "title": "藝教紀元—水墨藝術教育暨黃光男教授創作特展",
+   "start": "2026-11-28",
+   "end": "2026-12-27",
+   "place": "國立臺灣藝術教育館 第1、2展覽廳",
+   "address": "臺北市南海路四十七號",
+   "lat": 25.032319,
+   "lng": 121.51206,
+   "km": 10.0,
+   "min": 21,
+   "price": "",
+   "url": "https://www.arte.gov.tw/pro1_exh_now.asp?KeyID=4606",
+   "unit": "",
+   "desc": "本展以臺灣水墨藝術教育的傳承與發展為核心，透過近代名家作品與黃光男教授的藝術創作，呈現水墨藝術在教學、創作與生命實踐中的多元面貌。從師法自然、寄情筆墨，到以物寓志、得意忘象，探索藝術家如何將生活經驗與情感思想轉化為獨特的心象表現，展現水墨藝術兼具審美與修身的精神內涵。藉由藝術教育與創作實踐的相互映照，引領觀眾理解傳統筆",
+   "permanent": false
+  },
+  {
+   "id": "6b09562026b3245efc7538b3",
+   "title": "2026《社區共享．歡樂無限》繪畫得獎作品定點展覽",
+   "start": "2026-12-12",
+   "end": "2026-12-27",
+   "place": "國立臺灣藝術教育館 美學空間",
+   "address": "臺北市南海路四十七號",
+   "lat": 25.032319,
+   "lng": 121.51206,
+   "km": 10.0,
+   "min": 21,
+   "price": "",
+   "url": "https://www.arte.gov.tw/pro1_exh_now.asp?KeyID=4614",
+   "unit": "",
+   "desc": "民眾與社區關懷據點共享社區資源，並積極融入社區活動，創造各項歡樂無限的景象。本會鼓勵銀髮長者及學生透過畫筆創意揮灑，將社區舉辦歡樂藝文活動，化作藝術作品。本會將美術專家評選出100件得獎作品作定點展覽。 Members of the public and community care centers share com",
+   "permanent": false
+  },
+  {
+   "id": "6b09562026b3245efc7538b4",
+   "title": "人間有味是清歡",
+   "start": "2026-12-16",
+   "end": "2026-12-27",
+   "place": "國立臺灣藝術教育館 第3展覽廳",
+   "address": "臺北市南海路四十七號",
+   "lat": 25.032319,
+   "lng": 121.51206,
+   "km": 10.0,
+   "min": 21,
+   "price": "",
+   "url": "https://www.arte.gov.tw/pro1_exh_now.asp?KeyID=4613",
+   "unit": "",
+   "desc": "人間有味是清歡。是創作者累積30多年畫筆生涯，堅持利用工作餘暇寄情藝術，展出有台灣鄉土溫情的兒童插畫、畫室裡的靜物寫生、旅途中的色彩光影，期望透過作品，邀您在繁華步調中放慢腳步，尋回生命最純粹的日常美好滋味。 “Finding Joy in Life’s Simple Pleasures” reflects the a",
    "permanent": false
   },
   {
