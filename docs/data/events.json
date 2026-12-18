@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 09:42",
+ "updated": "2026-12-18 08:11",
  "events": [
   {
    "id": "songshan-60092425-ca17-4841-a059-23974460d8f6",
@@ -107,6 +107,40 @@
    "close": "19:00"
   },
   {
+   "id": "cksmh-61186",
+   "title": "第十一屆全國學藝競賽孩子的藝想世界公益畫展(免費參觀)",
+   "start": "2026-11-20",
+   "end": "2026-12-21",
+   "place": "中正紀念堂 三樓藝廊",
+   "address": "臺北市中正區中山南路21號",
+   "lat": 25.0347,
+   "lng": 121.5218,
+   "km": 11.0,
+   "min": 23,
+   "price": "免費",
+   "url": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61186",
+   "unit": "中正紀念堂",
+   "desc": "安得烈慈善協會長期透過舉辦學藝競賽，建構一個讓脆弱家庭兒少得以展現潛能、看見自我價值的圓夢舞台。「第11屆全國學藝競賽」，吸引全台1,996件作品熱烈參賽，涵蓋繪畫、書法、作文及硬筆書法四大類，最終選拔出150位優秀學子。同學們透...",
+   "permanent": false
+  },
+  {
+   "id": "cksmh-61195",
+   "title": "金赫獎年度設計展《鼓動未來》(免費參觀)",
+   "start": "2026-12-18",
+   "end": "2026-12-23",
+   "place": "中正紀念堂 3展廳",
+   "address": "臺北市中正區中山南路21號",
+   "lat": 25.0347,
+   "lng": 121.5218,
+   "km": 11.0,
+   "min": 23,
+   "price": "免費",
+   "url": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61195",
+   "unit": "中正紀念堂",
+   "desc": "本次年度設計展以《鼓動未來》為主題，共包括「起搏、脈絡、共振、回響、未來」五大展區，展出涵蓋視覺設計、數位繪畫、攝影、UI介面、遊戲設計及影音動畫等共89件獲獎...",
+   "permanent": false
+  },
+  {
    "id": "huashan-6acf1dc3c0643a17c09d69fe",
    "title": "《風景正在發生 Landscapes in the Making 》 台灣藝術家五人聯展A Group Exhibition of Five Taiwanese Artists",
    "start": "2026-10-21",
@@ -138,6 +172,23 @@
    "url": "https://www.songshanculturalpark.org/exhibition/activity/475c8d4e-f5a1-4c7e-8483-ddecf0280c8a",
    "unit": "松山文創園區",
    "desc": "TPAF 台灣耳機文化節，是專為耳機與音樂愛好者打造的年度盛會，匯集國內外知名耳機品牌、代理商與音頻設備廠商，展出各式頂級耳機、入耳式監聽耳機（IEM）、耳擴 DAC 器材。透過現場試聽、品牌交流與產品體驗，讓更多人感受耳機文化的魅力，探索音樂聆聽的無限可能。",
+   "permanent": false
+  },
+  {
+   "id": "cksmh-61191",
+   "title": "2026第11屆MAKAPAH美術獎及第17屆全國原住民族兒童繪畫創作比賽得獎作品展(免費參觀)",
+   "start": "2026-11-28",
+   "end": "2026-12-27",
+   "place": "中正紀念堂 一樓藝廊",
+   "address": "臺北市中正區中山南路21號",
+   "lat": 25.0347,
+   "lng": 121.5218,
+   "km": 11.0,
+   "min": 23,
+   "price": "免費",
+   "url": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61191",
+   "unit": "中正紀念堂",
+   "desc": "「MAKAPAH」源自阿美族語「美、漂亮、令人讚嘆」，原民會自2013年開辦MAKAPAH美術獎，以攝影、繪畫及兒童創作記錄原住民族文化與生命故事。 「第11屆MAKAPAH美術...",
    "permanent": false
   },
   {
@@ -299,6 +350,40 @@
    "permanent": false
   },
   {
+   "id": "cksmh-61194",
+   "title": "洄瀾情深 蔡美慧畫藝暨陶瓷展(免費參觀)",
+   "start": "2026-12-19",
+   "end": "2027-01-03",
+   "place": "中正紀念堂 4展廳",
+   "address": "臺北市中正區中山南路21號",
+   "lat": 25.0347,
+   "lng": 121.5218,
+   "km": 11.0,
+   "min": 23,
+   "price": "免費",
+   "url": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61194",
+   "unit": "中正紀念堂",
+   "desc": "藝術家蔡美慧曾旅居海內外，師事多位書畫名家，熟練花鳥、山水與人物技法，本次個展回望藝術創作歷程，把對家人、土地與生命的深厚情感化為筆墨與釉彩。展出作品涵蓋水墨、陶瓷及溼壁畫、洋彩瓷等媒材，題材橫跨人物、山水、花卉及蟲...",
+   "permanent": false
+  },
+  {
+   "id": "cksmh-61197",
+   "title": "鳩安居歲月-張克齊藝術回顧展 (免費參觀)",
+   "start": "2026-12-16",
+   "end": "2027-01-05",
+   "place": "中正紀念堂 2展廳",
+   "address": "臺北市中正區中山南路21號",
+   "lat": 25.0347,
+   "lng": 121.5218,
+   "km": 11.0,
+   "min": 23,
+   "price": "免費",
+   "url": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61197",
+   "unit": "中正紀念堂",
+   "desc": "工筆花鳥畫家張克齊（1950–2025）辭世一週年紀念展，以其畫室「鳩安居」為題，展出110件花卉、禽鳥與走獸佳作，並呈現手稿及文房用具，帶領觀眾走進藝術家的創作日常。秉持「所畫之物，必所親見」的信念，張克齊透過細膩觀...",
+   "permanent": false
+  },
+  {
    "id": "huashan-6ad5d89dc0643a17c09de4cf",
    "title": "《看不見的刻度》10/30 深刻登場，揭開工藝背後無形的時間重量",
    "start": "2026-10-30",
@@ -330,6 +415,23 @@
    "url": "https://www.songshanculturalpark.org/exhibition/activity/0615ab13-a65d-4c72-974b-5b378a184a8d",
    "unit": "松山文創園區",
    "desc": "THE ZODIAC｜十二生肖展",
+   "permanent": false
+  },
+  {
+   "id": "cksmh-61180",
+   "title": "「有這樣的宿舍，你幾點回家？」新宿舍運動展(免費參觀)",
+   "start": "2026-11-10",
+   "end": "2027-01-31",
+   "place": "中正紀念堂 中央通廊",
+   "address": "臺北市中正區中山南路21號",
+   "lat": 25.0347,
+   "lng": 121.5218,
+   "km": 11.0,
+   "min": 23,
+   "price": "免費",
+   "url": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61180",
+   "unit": "中正紀念堂",
+   "desc": "一張床、一張書桌、一個衣櫃、幾個室友，夠不夠成為大學生活的起點？✽115年11月18、19日中正紀念堂年度機電保養閉館2日不開放參觀✽大學宿舍，是臺灣許多人離家後，第一個學習獨自生活的地方。過去，大學宿舍常被視為提供床位的設施。擁擠的房間或許帶來緊密的室友情...",
    "permanent": false
   },
   {
@@ -450,6 +552,23 @@
    "url": "https://www.tfam.museum/Exhibition/Exhibition_page.aspx?id=816&ddlLang=zh-tw",
    "unit": "臺北市立美術館",
    "desc": "愛，看不見、摸不到，卻一直存在我們的生活裡。《I Spy Love，發現愛》從心跳、引力、記憶、距離、身體與時間出發，透過四位藝術家的創作，邀請觀眾重新觀看關係如何形成、延續與被感知。 展覽結合聲音、攝影、雕塑、錄像與互動體驗，孩子與大人將一起傾聽心跳、觀察彼此、分享記憶、交換角色，並透過小書、觀展任務與創作體驗，把生",
+   "permanent": false
+  },
+  {
+   "id": "cksmh-61193",
+   "title": "TOMICA & PLARAIL交通慶典 in TAIPEI",
+   "start": "2026-12-17",
+   "end": "2027-03-01",
+   "place": "中正紀念堂 1展廳",
+   "address": "臺北市中正區中山南路21號",
+   "lat": 25.0347,
+   "lng": 121.5218,
+   "km": 11.0,
+   "min": 23,
+   "price": "",
+   "url": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61193",
+   "unit": "中正紀念堂",
+   "desc": "日本超人氣大型交通世界登台！結合動態鐵道造景、經典小汽車與互動闖關的親子交通慶典！結合日本TAKARATOMY旗下兩大代表性玩具品牌——「TOMICA多美小汽車」與「PLARAIL多美火車」，本展首度將日本大型交通世界巡迴展移師台灣舉辦！打破傳統靜態陳列模式，融合大規模動態鐵道造景、歷年經典小汽車展...",
    "permanent": false
   },
   {
@@ -1069,6 +1188,40 @@
    "url": "https://ntcart.museum/exhibition_content.aspx?id=H2609003",
    "unit": "新北市美術館",
    "desc": "從力量到創造，讓想像開始轉動。 探索基地的親子互動教育展以「從建構到創造」為策展核心，提供3至10歲兒童與陪伴者一個自在探索、勇於嘗試的藝術教育空間。從觀察與建構，到理解材料與動手製作，再透過想像與實驗進行創作，讓親子不只是欣賞作品，也能在觀看與動手實踐之間來回探索，體驗創造如何發生。 首檔展覽「動力夢工廠」以力量轉換",
+   "permanent": true
+  },
+  {
+   "id": "cksmh-51331",
+   "title": "自由花蕊(免費參觀)",
+   "start": "2025-11-24",
+   "end": "2030-12-31",
+   "place": "中正紀念堂 常設展廳",
+   "address": "臺北市中正區中山南路21號",
+   "lat": 25.0347,
+   "lng": 121.5218,
+   "km": 11.0,
+   "min": 23,
+   "price": "免費",
+   "url": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=51331",
+   "unit": "中正紀念堂",
+   "desc": "展覽內容介紹，請點選以下連結https://www.cksmh.gov.tw/cp.aspx?n=9398",
+   "permanent": true
+  },
+  {
+   "id": "cksmh-61182",
+   "title": "她的民主路(免費參觀)",
+   "start": "2026-11-05",
+   "end": "2030-12-31",
+   "place": "中正紀念堂 三樓多媒體人權展區",
+   "address": "臺北市中正區中山南路21號",
+   "lat": 25.0347,
+   "lng": 121.5218,
+   "km": 11.0,
+   "min": 23,
+   "price": "免費",
+   "url": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61182",
+   "unit": "中正紀念堂",
+   "desc": "展覽內容介紹，請點選以下連結https://www.cksmh.gov.tw/cp.aspx?n=10317",
    "permanent": true
   }
  ]
