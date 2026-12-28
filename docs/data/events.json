@@ -1,57 +1,6 @@
 {
- "updated": "2026-12-27 08:21",
+ "updated": "2026-12-28 08:34",
  "events": [
-  {
-   "id": "huashan-6acf1dc3c0643a17c09d69fe",
-   "title": "《風景正在發生 Landscapes in the Making 》 台灣藝術家五人聯展A Group Exhibition of Five Taiwanese Artists",
-   "start": "2026-10-21",
-   "end": "2026-12-27",
-   "place": "華山1914文化創意產業園區",
-   "address": "臺北市中正區八德路一段1號",
-   "lat": 25.0441,
-   "lng": 121.5293,
-   "km": 12.1,
-   "min": 24,
-   "price": "",
-   "url": "https://www.huashan1914.com/exhibition/%E5%A4%9A%E7%B4%8D%E8%97%9D%E8%A1%93",
-   "unit": "華山1914文化創意產業園區",
-   "desc": "《風景正在發生》台灣藝術家五人聯展 Landscapes in the Making 每天經過的街角、遠處熟悉的建築，在某次停下腳步時，忽然有了不同的樣子! 周政緯筆下的101，從城市的日常視角浮現。細密的線條、淡淡的色層，讓人重新留意建築之間的距離，以及那些平常匆匆走過的風景。 多納藝術於10月21日起推出《風景正在",
-   "permanent": false
-  },
-  {
-   "id": "songshan-475c8d4e-f5a1-4c7e-8483-ddecf0280c8a",
-   "title": "TPAF 台灣耳機文化節 2026 台北展",
-   "start": "2026-12-25",
-   "end": "2026-12-27",
-   "place": "松山文創園區",
-   "address": "臺北市信義區光復南路133號",
-   "lat": 25.044,
-   "lng": 121.5606,
-   "km": 14.9,
-   "min": 29,
-   "price": "",
-   "url": "https://www.songshanculturalpark.org/exhibition/activity/475c8d4e-f5a1-4c7e-8483-ddecf0280c8a",
-   "unit": "松山文創園區",
-   "desc": "TPAF 台灣耳機文化節，是專為耳機與音樂愛好者打造的年度盛會，匯集國內外知名耳機品牌、代理商與音頻設備廠商，展出各式頂級耳機、入耳式監聽耳機（IEM）、耳擴 DAC 器材。透過現場試聽、品牌交流與產品體驗，讓更多人感受耳機文化的魅力，探索音樂聆聽的無限可能。",
-   "permanent": false
-  },
-  {
-   "id": "cksmh-61191",
-   "title": "2026第11屆MAKAPAH美術獎及第17屆全國原住民族兒童繪畫創作比賽得獎作品展(免費參觀)",
-   "start": "2026-11-28",
-   "end": "2026-12-27",
-   "place": "中正紀念堂 一樓藝廊",
-   "address": "臺北市中正區中山南路21號",
-   "lat": 25.0347,
-   "lng": 121.5218,
-   "km": 11.0,
-   "min": 23,
-   "price": "免費",
-   "url": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61191",
-   "unit": "中正紀念堂",
-   "desc": "「MAKAPAH」源自阿美族語「美、漂亮、令人讚嘆」，原民會自2013年開辦MAKAPAH美術獎，以攝影、繪畫及兒童創作記錄原住民族文化與生命故事。 「第11屆MAKAPAH美術...",
-   "permanent": false
-  },
   {
    "id": "6a3ed9eb26b3247a14361dd4",
    "title": "「後慈湖・蔣生活」常設展",
@@ -277,6 +226,23 @@
    "url": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61200",
    "unit": "中正紀念堂",
    "desc": "本展以「墨緣傳承」為精神，粘景承從小隨父親習字，陸續跟隨許多名師學習、精進各書體至今。 展出60餘幅作品，包含粘景承以先父珍藏春聯詞句與手稿為靈感寫成的40對春聯及連屏、傳統對聯、篆刻等。呈現父子兩代及師生間的書藝情誼，...",
+   "permanent": false
+  },
+  {
+   "id": "cksmh-61201",
+   "title": "2027台灣國際文化藝術大聯盟國際聯展-拾得禪心-心葉十得(免費參觀)",
+   "start": "2027-01-06",
+   "end": "2027-01-17",
+   "place": "中正紀念堂 一樓藝廊",
+   "address": "臺北市中正區中山南路21號",
+   "lat": 25.0347,
+   "lng": 121.5218,
+   "km": 11.0,
+   "min": 23,
+   "price": "免費",
+   "url": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61201",
+   "unit": "中正紀念堂",
+   "desc": "本次展覽匯聚海內外藝術家六十多位，展出近百幅彩墨、書法、攝影、雕塑及壓花等複合媒材作品。展覽以「拾得禪心」呼應書畫與禪宗美學，追尋心性修養與內在平靜；「心葉十得」諧音映照「拾得ӎ...",
    "permanent": false
   },
   {
@@ -533,7 +499,8 @@
    "url": "https://www.songshanculturalpark.org/exhibition/activity/643e7202-39bd-4162-b058-4154bf9aeebc",
    "unit": "松山文創園區",
    "desc": "為了紀念以古館春一老師的人氣排球漫畫為原作的《排球少年!!》動畫開播 10 週年，「排球少年!!動畫 10 週年紀念展 IMMERSIVE EXHIBITION」於 2026 年 12 月 25 日（五）起在松山文創園區展出。透過巨型螢幕及震撼音效打造身歷其境的沉浸式展覽，帶領觀眾回顧作品中的名場面與登場角色。",
-   "permanent": false
+   "permanent": false,
+   "close": "18:00"
   },
   {
    "id": "huashan-6b166862fd5bae136c3b3495",
@@ -601,7 +568,26 @@
    "url": "https://www.huashan1914.com/exhibition/DAN%20DA%20DAN",
    "unit": "華山1914文化創意產業園區",
    "desc": "膽大黨 Animation Works展 2026.12.25 ~ 2027.04.06 華山1914文創園區 東2A、B館 (台北市中正區八德路一段1號) 活動購票 ( https://pse.is/9v6qkf ) — 📌必看亮點— ★ 人氣動畫製作秘辛，首度登台大公開！ ★ 體驗高速婆婆隧道場景，挑戰你的膽大程度",
-   "permanent": false
+   "permanent": false,
+   "close": "18:00"
+  },
+  {
+   "id": "6ae22db926b3245efc75373e",
+   "title": "《最強台灣媽——媽祖文化展》",
+   "start": "2027-01-01",
+   "end": "2027-04-06",
+   "place": "臺北花博公園流行館",
+   "address": "臺北市中山區玉門街1號",
+   "lat": 25.0703327951616,
+   "lng": 121.522767723459,
+   "km": 13.3,
+   "min": 26,
+   "price": "",
+   "url": "https://www.opentix.life/program/2115274531652624385",
+   "unit": "",
+   "desc": "",
+   "permanent": false,
+   "close": "18:00"
   },
   {
    "id": "tfam-817",
@@ -619,6 +605,24 @@
    "unit": "臺北市立美術館",
    "desc": "本展回顧坂本龍一（1952–2023）自2000年代以來開創性的藝術實踐，呈現他如何透過聲音、影像、數位技術與真實世界的結合，突破媒介界線，形塑當代感知經驗的新語彙。 展覽集結七組大型裝置作品，並精選相關文獻資料，包括1999年歌劇《LIFE》的檔案選粹，回溯坂本龍一對生命、環境、科技與「共生」的思考，以及其創作逐步走",
    "permanent": false
+  },
+  {
+   "id": "6ad7a1c526b3245efc7536cd",
+   "title": "現代藝術百年：莫內到馬諦斯-托雷多美術館珍藏展II",
+   "start": "2026-12-12",
+   "end": "2027-04-13",
+   "place": "富邦美術館1樓",
+   "address": "臺北市信義區松高路79號",
+   "lat": 25.03938,
+   "lng": 121.5712054,
+   "km": 15.7,
+   "min": 30,
+   "price": "",
+   "url": "https://www.opentix.life/program/2107772014162726913",
+   "unit": "",
+   "desc": "",
+   "permanent": false,
+   "close": "18:00"
   },
   {
    "id": "songshan-ef7b55b4-2233-4615-91d4-52b85290628a",
@@ -1136,6 +1140,24 @@
    "unit": "中正紀念堂",
    "desc": "展覽內容介紹，請點選以下連結https://www.cksmh.gov.tw/cp.aspx?n=10317",
    "permanent": true
+  },
+  {
+   "id": "6955575326b32416dc3491e4",
+   "title": "2026【唱 我們的歌 流行音樂故事展】",
+   "start": "2026-01-01",
+   "end": "2030-12-31",
+   "place": "臺北流行音樂中心文化館",
+   "address": "臺北市南港區忠孝東路七段99號",
+   "lat": 25.0512648183006,
+   "lng": 121.597644125407,
+   "km": 18.7,
+   "min": 35,
+   "price": "",
+   "url": "https://www.opentix.life/program/1997861121855938561",
+   "unit": "文化部",
+   "desc": "",
+   "permanent": true,
+   "close": "17:00"
   }
  ]
 }
