@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 11:28",
+ "updated": "2026-12-30 09:46",
  "events": [
   {
    "id": "6a3ed9eb26b3247a14361dd4",
@@ -243,6 +243,40 @@
    "url": "https://event.culture.tw/mocweb/reg/CKSMH/Detail.init.ctr?actId=61201",
    "unit": "中正紀念堂",
    "desc": "本次展覽匯聚海內外藝術家六十多位，展出近百幅彩墨、書法、攝影、雕塑及壓花等複合媒材作品。展覽以「拾得禪心」呼應書畫與禪宗美學，追尋心性修養與內在平靜；「心葉十得」諧音映照「拾得ӎ...",
+   "permanent": false
+  },
+  {
+   "id": "6b2cf16526b3246558cc51b6",
+   "title": "風象畫會 2027年度抽象畫展",
+   "start": "2027-01-13",
+   "end": "2027-01-24",
+   "place": "國立臺灣藝術教育館 美學空間",
+   "address": "臺北市南海路四十七號",
+   "lat": 25.032319,
+   "lng": 121.51206,
+   "km": 10.0,
+   "min": 21,
+   "price": "",
+   "url": "https://www.arte.gov.tw/pro1_exh_now.asp?KeyID=4622",
+   "unit": "",
+   "desc": "讓每一件作品都成為藝術家內在精神的獨特呈現，讓不同的創作個體在自由與自覺之間，展現抽象繪畫豐富而多元的藝術可能性。 以抽象為形式 /以自由為精神/以自我實現為創作目的 Each work becomes a unique expression of the artist's inner spirit, allowing",
+   "permanent": false
+  },
+  {
+   "id": "6b2cf16526b3246558cc51b7",
+   "title": "漸悟和頓悟的水墨書法創作—程英斌和張尚為雙人展",
+   "start": "2027-01-13",
+   "end": "2027-01-24",
+   "place": "國立臺灣藝術教育館 第3展覽廳",
+   "address": "臺北市南海路四十七號",
+   "lat": 25.032319,
+   "lng": 121.51206,
+   "km": 10.0,
+   "min": 21,
+   "price": "",
+   "url": "https://www.arte.gov.tw/pro1_exh_now.asp?KeyID=4620",
+   "unit": "程英斌、張尚為",
+   "desc": "水墨書法的漸悟和頓悟創作法，前者以著古典的勤學，對應著後者偶發的創新。此正好是由西洋古典油畫跨界至水墨書法創作的程英斌，對應著長期致力水墨書法創作的張尚為，於擬古和創新中，展現一種古典和現代的對話。 In the creation of Chinese ink painting and calligraphy, gra",
    "permanent": false
   },
   {
@@ -658,23 +692,6 @@
    "desc": "歷史與文化交融的五樓特展區~大河東去：從滬尾到淡水 時間：1/2(五)-12/30(日) 08:30-17:00 地點：淡水分館5樓展覽區（淡水區文化路65號） 電話：02-2622-4664分機224 簡介： 匯集了百年來的珍貴史料，包括首任淡水區長蔡葉偉授權的蔡坤煌醫師攝影作品，希望能完整呈現淡水的文化底蘊。特展以",
    "permanent": true,
    "close": "17:00"
-  },
-  {
-   "id": "songshan-07e87658-6bea-4715-b633-5e44cd2d9e30",
-   "title": "松菸夜光花園 光影展 THE LUMINOUS GARDEN",
-   "start": "2026-01-31",
-   "end": "2026-12-31",
-   "place": "松山文創園區",
-   "address": "臺北市信義區光復南路133號",
-   "lat": 25.044,
-   "lng": 121.5606,
-   "km": 14.9,
-   "min": 29,
-   "price": "",
-   "url": "https://www.songshanculturalpark.org/exhibition/activity/07e87658-6bea-4715-b633-5e44cd2d9e30",
-   "unit": "松山文創園區",
-   "desc": "夜幕降臨，松菸開始發光 巴洛克花園悄然甦醒，點亮臺北夜生活 光，沿著古蹟綻放 影，在樹稍間流動 走著走著，就被夜色療癒了！",
-   "permanent": true
   },
   {
    "id": "67d8874426b32408680bed6f",
@@ -1105,6 +1122,23 @@
    "url": "https://ntcart.museum/exhibition_content.aspx?id=H2609003",
    "unit": "新北市美術館",
    "desc": "從力量到創造，讓想像開始轉動。 探索基地的親子互動教育展以「從建構到創造」為策展核心，提供3至10歲兒童與陪伴者一個自在探索、勇於嘗試的藝術教育空間。從觀察與建構，到理解材料與動手製作，再透過想像與實驗進行創作，讓親子不只是欣賞作品，也能在觀看與動手實踐之間來回探索，體驗創造如何發生。 首檔展覽「動力夢工廠」以力量轉換",
+   "permanent": true
+  },
+  {
+   "id": "songshan-07e87658-6bea-4715-b633-5e44cd2d9e30",
+   "title": "松菸夜光花園 光影展 THE LUMINOUS GARDEN",
+   "start": "2026-01-31",
+   "end": "2027-12-31",
+   "place": "松山文創園區",
+   "address": "臺北市信義區光復南路133號",
+   "lat": 25.044,
+   "lng": 121.5606,
+   "km": 14.9,
+   "min": 29,
+   "price": "",
+   "url": "https://www.songshanculturalpark.org/exhibition/activity/07e87658-6bea-4715-b633-5e44cd2d9e30",
+   "unit": "松山文創園區",
+   "desc": "夜幕降臨，松菸開始發光 巴洛克花園悄然甦醒，點亮臺北夜生活 光，沿著古蹟綻放 影，在樹稍間流動 走著走著，就被夜色療癒了！",
    "permanent": true
   },
   {
